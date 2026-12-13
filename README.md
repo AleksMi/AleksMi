@@ -2,6 +2,10 @@
   <img src="https://komarev.com/ghpvc/?username=antistatus&label=Views&color=0e75b6&style=flat" alt="Profile views" />
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Системный+инженер;Пусконаладка+и+интеграция+Smart+Home;Network+%26+Automation+Specialist" alt="Typing SVG" />
+</div>
+
 # antistatus
 
 Системная интеграция, сетевая инфраструктура, автоматизация инженерных систем и self-hosted сервисы.
