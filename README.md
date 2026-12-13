@@ -6,17 +6,13 @@
 
 Системная интеграция, сетевая инфраструктура, автоматизация инженерных систем и self-hosted сервисы.
 
-<div align="center">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Системный+инженер;Пусконаладка+и+интеграция+Smart+Home;Network+%26+Automation+Specialist](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9+%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80;%D0%9F%D1%83%D1%81%D0%BA%D0%BE%D0%BD%D0%B0%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0+%D0%B8+%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F+Smart+Home;Network+%26+Automation+Specialist)" alt="Typing SVG" />
-</div>
-
-
 ---
 
 ### Стек и инфраструктура
 
 **Автоматизация и разработка**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Savant](https://img.shields.io/badge/Savant-00A3E0?style=for-the-badge&labelColor=000000)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
