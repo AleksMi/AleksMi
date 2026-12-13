@@ -11,6 +11,8 @@
 ### Стек и инфраструктура
 
 **Автоматизация и разработка**
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![KNX](https://img.shields.io/badge/KNX-047857?style=flat-square&logo=knx&logoColor=white)
 ![Savant](https://img.shields.io/badge/Savant-00A3E0?style=flat-square)
