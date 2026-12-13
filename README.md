@@ -12,7 +12,7 @@
 
 **Автоматизация и разработка**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![KNX](https://img.shields.io/badge/KNX-E30613?style=flat-square&logo=knx&logoColor=white)
+![KNX](https://img.shields.io/badge/KNX-047857?style=flat-square&logo=knx&logoColor=white)
 ![Savant](https://img.shields.io/badge/Savant-00A3E0?style=flat-square)
 ![Control4](https://img.shields.io/badge/Control4-FF6B00?style=flat-square)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
