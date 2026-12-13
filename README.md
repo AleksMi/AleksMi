@@ -2,8 +2,6 @@
   <img src="https://komarev.com/ghpvc/?username=antistatus&label=Views&color=0e75b6&style=flat" alt="Profile views" />
 </div>
 
-# antistatus
-
 Системная интеграция, сетевая инфраструктура, автоматизация инженерных систем и self-hosted сервисы.
 
 ---
