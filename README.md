@@ -25,6 +25,7 @@
 
 
 ![MikroTik](https://img.shields.io/badge/MikroTik%20RouterOS-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Ruckus](https://img.shields.io/badge/Ruckus-293239?style=flat-square&logo=mikrotik&logoColor=white)
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 
