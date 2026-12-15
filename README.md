@@ -2,22 +2,22 @@
 
 **Системная интеграция · умный дом · сети · self-hosted**
 
-Пусконаладка BMS и AV, сетевая архитектура, локальная автоматизация.
+Пусконаладка BMS и AV, сетевая архитектура и локальная автоматизация.
 
 [![Telegram](https://img.shields.io/badge/Telegram-2F3B45?style=flat-square&logo=telegram&logoColor=white)](https://t.me/antistatus)
-[![Email](https://img.shields.io/badge/Email-2F3B45?style=flat-square&logo=maildotru&logoColor=white)](mailto:antistatus@mail.ru)
-[![Site](https://img.shields.io/badge/Site-2F3B45?style=flat-square&logo=materialformkdocs&logoColor=white)](http://antistatus.ru)
+[![Email](https://img.shields.io/badge/Email-2F3B45?style=flat-square&logo=gmail&logoColor=white)](mailto:antistatus@mail.ru)
+[![Сайт](https://img.shields.io/badge/Site-2F3B45?style=flat-square&logo=internetarchive&logoColor=white)](http://antistatus.ru)
 
 </div>
 
 ---
 
-### Стек
+### Технологический стек
 
 **Умный дом / AV / BMS**
 
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-4A5A68?style=flat-square&logo=homeassistant&logoColor=white)
-![NodeRed](https://img.shields.io/badge/NodeRed-4A5A68?style=flat-square&logo=nodered&logoColor=white)
+![Node-RED](https://img.shields.io/badge/Node--RED-4A5A68?style=flat-square&logo=nodered&logoColor=white)
 ![Zigbee](https://img.shields.io/badge/Zigbee-4A5A68?style=flat-square&logo=zigbee&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-4A5A68?style=flat-square&logo=mqtt&logoColor=white)
 ![KNX](https://img.shields.io/badge/KNX-4A5A68?style=flat-square&logo=knx&logoColor=white)
@@ -42,8 +42,8 @@
 ![Linux](https://img.shields.io/badge/Linux-4A5A68?style=flat-square&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-4A5A68?style=flat-square&logo=docker&logoColor=white)
 ![Nextcloud](https://img.shields.io/badge/Nextcloud-4A5A68?style=flat-square&logo=nextcloud&logoColor=white)
-![MkDocs](https://img.shields.io/badge/MkDocs-4A5A68?style=flat-square&logo=materialformkdocs&logoColor=white)
-![HomeLab](https://img.shields.io/badge/HomeLab-4A5A68?style=flat-square&logo=homelab&logoColor=white)
+![MkDocs](https://img.shields.io/badge/MkDocs-4A5A68?style=flat-square&logo=markdown&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-4A5A68?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -51,15 +51,13 @@
 
 | Направление | Что делаю |
 | :--- | :--- |
-| **Умный дом и BMS** | Пусконаладка KNX, Modbus RTU, DALI; интеграция Savant и Control4; шлюзы HVAC и охранных систем; локальная автоматизация на Home Assistant |
-| **Сети и безопасность** | hub-and-spoke (WireGuard, SSTP), точечная маршрутизация на MikroTik RouterOS и OpenWrt, сегментация и Wi-Fi на Pakedge / Ruckus |
-| **Self-hosted** | Почта, базы знаний, облако и синхронизация в Docker; документация на MkDocs Material |
-| **Прикладная автоматизация** | Утилиты на Python (`aiogram`), диагностика сетей, обработка данных, автоматизация баз знаний |
+| **Умный дом и BMS** | Пусконаладка KNX, Modbus RTU и DALI; интеграция Savant и Control4; шлюзы HVAC и охранных систем; локальная автоматизация на Home Assistant |
+| **Сети и безопасность** | Архитектура hub-and-spoke на WireGuard и SSTP; точечная маршрутизация на MikroTik RouterOS и OpenWrt; сегментация и Wi-Fi на Pakedge и Ruckus |
+| **Self-hosted** | Почтовые сервисы, базы знаний, облачные хранилища и синхронизация в Docker; документация на MkDocs Material |
+| **Прикладная автоматизация** | Утилиты на Python с `aiogram`, диагностика сетей, обработка данных и автоматизация баз знаний |
 
 ---
 
 ### Принципы
 
-Локальные решения, открытые стандарты, воспроизводимая инфраструктура. Если что-то нельзя описать в README — оно не готово.
-
----
+Локальные решения, открытые стандарты и воспроизводимая инфраструктура. Если процесс нельзя описать в README, он не готов.
