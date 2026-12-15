@@ -4,9 +4,9 @@
 
 Пусконаладка BMS и AV, сетевая архитектура, локальная автоматизация.
 
-[![Telegram](https://img.shields.io/badge/Telegram-2F3B45?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_TG)
-[![Email](https://img.shields.io/badge/Email-2F3B45?style=flat-square&logo=maildotru&logoColor=white)](mailto:YOUR_EMAIL)
-[![Site](https://img.shields.io/badge/Site-2F3B45?style=flat-square&logo=materialformkdocs&logoColor=white)](https://YOUR_SITE)
+[![Telegram](https://img.shields.io/badge/Telegram-2F3B45?style=flat-square&logo=telegram&logoColor=white)](https://t.me/antistatus)
+[![Email](https://img.shields.io/badge/Email-2F3B45?style=flat-square&logo=maildotru&logoColor=white)](mailto:antistatus@mail.ru)
+[![Site](https://img.shields.io/badge/Site-2F3B45?style=flat-square&logo=materialformkdocs&logoColor=white)](http://antistatus.ru)
 
 </div>
 
@@ -16,8 +16,11 @@
 
 **Умный дом / AV / BMS**
 
-![KNX](https://img.shields.io/badge/KNX-4A5A68?style=flat-square&logo=knx&logoColor=white)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-4A5A68?style=flat-square&logo=homeassistant&logoColor=white)
+![NodeRed](https://img.shields.io/badge/NodeRed-4A5A68?style=flat-square&logo=nodered&logoColor=white)
+![Zigbee](https://img.shields.io/badge/Zigbee-4A5A68?style=flat-square&logo=zigbee&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-4A5A68?style=flat-square&logo=mqtt&logoColor=white)
+![KNX](https://img.shields.io/badge/KNX-4A5A68?style=flat-square&logo=knx&logoColor=white)
 ![Savant](https://img.shields.io/badge/Savant-4A5A68?style=flat-square)
 ![Control4](https://img.shields.io/badge/Control4-4A5A68?style=flat-square)
 ![Modbus](https://img.shields.io/badge/Modbus-4A5A68?style=flat-square&logo=modbus&logoColor=white)
@@ -40,6 +43,7 @@
 ![Docker](https://img.shields.io/badge/Docker-4A5A68?style=flat-square&logo=docker&logoColor=white)
 ![Nextcloud](https://img.shields.io/badge/Nextcloud-4A5A68?style=flat-square&logo=nextcloud&logoColor=white)
 ![MkDocs](https://img.shields.io/badge/MkDocs-4A5A68?style=flat-square&logo=materialformkdocs&logoColor=white)
+![HomeLab](https://img.shields.io/badge/HomeLab-4A5A68?style=flat-square&logo=homelab&logoColor=white)
 
 ---
 
@@ -59,33 +63,3 @@
 Локальные решения, открытые стандарты, воспроизводимая инфраструктура. Если что-то нельзя описать в README — оно не готово.
 
 ---
-
-<details>
-<summary>Статистика GitHub</summary>
-<br>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=antistatus&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=antistatus&theme=transparent&hide_border=true" alt="Streak" />
-</p>
-</details>
-
-<div align="center">
-<sub>
-<img src="https://komarev.com/ghpvc/?username=antistatus&label=views&color=4A5A68&style=flat-square" alt="Profile views" />
-</sub>
-</div>
-
-<!--
-**AleksMi/AleksMi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
